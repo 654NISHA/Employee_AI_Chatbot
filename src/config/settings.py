@@ -15,4 +15,13 @@ GROQ_MODEL = os.getenv("GROQ_MODEL")
 if not GROQ_API_KEY:
     raise ValueError("GROQ_API_KEY is not set in the environment variables.")
 
+if not GROQ_MODEL:
+    raise ValueError("GROQ_MODEL is not set in the environment variables.")
+
+def main():
+    print("Configuration loaded successfully!")
+
+if __name__ == "__main__":
+    main()
+
 
