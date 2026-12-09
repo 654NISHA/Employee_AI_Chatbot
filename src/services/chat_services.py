@@ -5,8 +5,11 @@ from src.config.prompts import SYSTEM_PROMPT
 from src.logger import logger
 
 
-def get_chat_response(user_input: str) -> str:
-    """Generate chatbot response using Groq."""
+def get_chat_response(
+    user_input: str,
+    history: list[dict] | None = None
+) -> str:
+    """Generate chatbot response using conversation history."""
 
     try:
         if not user_input.strip():
@@ -16,12 +19,25 @@ def get_chat_response(user_input: str) -> str:
 
         client = get_client()
 
+        # Start with the trusted system prompt
+        messages = [
+            {"role": "system", "content": SYSTEM_PROMPT}
+        ]
+
+        # Add previous conversation messages
+        if history:
+            messages.extend(history[-10:])
+
+        # Add the current user question
+        messages.append({
+            "role": "user",
+            "content": user_input
+        })
+
+        # Send complete conversation to Groq
         response = client.chat.completions.create(
             model=GROQ_MODEL,
-            messages=[
-                {"role": "system", "content": SYSTEM_PROMPT},
-                {"role": "user", "content": user_input}
-            ]
+            messages=messages
         )
 
         answer = response.choices[0].message.content

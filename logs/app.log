@@ -77,3 +77,73 @@ Traceback (most recent call last):
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 422 Client Error: Unprocessable Entity for url: http://127.0.0.1:8000/chat
 2026-12-07 23:41:57,683 - INFO - employee_chatbot - AI response displayed.
+2026-12-09 15:33:43,035 - INFO - employee_chatbot - FastAPI application initialized.
+2026-12-09 15:33:54,549 - INFO - employee_chatbot - User submitted a question.
+2026-12-09 15:33:54,598 - ERROR - employee_chatbot - Unable to connect to FastAPI.
+Traceback (most recent call last):
+  File "C:\Users\nisha\OneDrive\Desktop\employee_chatbot\frontend\app.py", line 65, in get_ai_response
+    response.raise_for_status()
+  File "C:\Users\nisha\OneDrive\Desktop\employee_chatbot\.venv\Lib\site-packages\requests\models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 422 Client Error: Unprocessable Entity for url: http://127.0.0.1:8000/chat
+2026-12-09 15:33:54,605 - INFO - employee_chatbot - AI response displayed.
+2026-12-09 15:34:11,513 - INFO - employee_chatbot - User submitted a question.
+2026-12-09 15:34:11,546 - ERROR - employee_chatbot - Unable to connect to FastAPI.
+Traceback (most recent call last):
+  File "C:\Users\nisha\OneDrive\Desktop\employee_chatbot\frontend\app.py", line 65, in get_ai_response
+    response.raise_for_status()
+  File "C:\Users\nisha\OneDrive\Desktop\employee_chatbot\.venv\Lib\site-packages\requests\models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 422 Client Error: Unprocessable Entity for url: http://127.0.0.1:8000/chat
+2026-12-09 15:34:11,550 - INFO - employee_chatbot - AI response displayed.
+2026-12-09 15:37:05,037 - INFO - employee_chatbot - User submitted a question.
+2026-12-09 15:37:05,051 - ERROR - employee_chatbot - Error communicating with Chat API.
+Traceback (most recent call last):
+  File "C:\Users\nisha\OneDrive\Desktop\employee_chatbot\frontend\app.py", line 69, in get_ai_response
+    response.raise_for_status()
+  File "C:\Users\nisha\OneDrive\Desktop\employee_chatbot\.venv\Lib\site-packages\requests\models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 422 Client Error: Unprocessable Entity for url: http://127.0.0.1:8000/chat
+2026-12-09 15:37:05,052 - INFO - employee_chatbot - AI response displayed.
+2026-12-09 15:37:59,138 - INFO - employee_chatbot - FastAPI application initialized.
+2026-12-09 15:38:14,026 - INFO - employee_chatbot - User submitted a question.
+2026-12-09 15:38:14,026 - INFO - employee_chatbot - Sending chat request to FastAPI.
+2026-12-09 15:38:14,060 - ERROR - employee_chatbot - API error. Status: 422, Details: {"detail":[{"type":"missing","loc":["body","user_input"],"msg":"Field required","input":{"message":"hi","history":[]}}]}
+2026-12-09 15:38:14,060 - INFO - employee_chatbot - AI response displayed.
+2026-12-09 15:42:46,236 - INFO - employee_chatbot - FastAPI application initialized.
+2026-12-09 15:43:36,452 - INFO - employee_chatbot - Received user input: hello
+2026-12-09 15:43:36,452 - INFO - employee_chatbot - Generating chatbot response.
+2026-12-09 15:43:40,027 - INFO - httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-09 15:43:40,084 - INFO - employee_chatbot - Response generated successfully.
+2026-12-09 15:45:21,158 - INFO - employee_chatbot - User submitted a question.
+2026-12-09 15:45:21,167 - INFO - employee_chatbot - Sending chat request to FastAPI.
+2026-12-09 15:45:21,191 - INFO - employee_chatbot - Received user input: hi
+2026-12-09 15:45:21,191 - INFO - employee_chatbot - Generating chatbot response.
+2026-12-09 15:45:22,048 - INFO - httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-09 15:45:22,050 - INFO - employee_chatbot - Response generated successfully.
+2026-12-09 15:45:22,058 - INFO - employee_chatbot - AI response received successfully.
+2026-12-09 15:45:22,060 - INFO - employee_chatbot - AI response displayed.
+2026-12-09 15:45:28,895 - INFO - employee_chatbot - User submitted a question.
+2026-12-09 15:45:28,895 - INFO - employee_chatbot - Sending chat request to FastAPI.
+2026-12-09 15:45:28,907 - INFO - employee_chatbot - Received user input: my name is nisha
+2026-12-09 15:45:28,907 - INFO - employee_chatbot - Generating chatbot response.
+2026-12-09 15:45:29,555 - INFO - httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-09 15:45:29,560 - INFO - employee_chatbot - Response generated successfully.
+2026-12-09 15:45:29,564 - INFO - employee_chatbot - AI response received successfully.
+2026-12-09 15:45:29,571 - INFO - employee_chatbot - AI response displayed.
+2026-12-09 15:45:50,012 - INFO - employee_chatbot - User submitted a question.
+2026-12-09 15:45:50,021 - INFO - employee_chatbot - Sending chat request to FastAPI.
+2026-12-09 15:45:50,033 - INFO - employee_chatbot - Received user input: i am senior employee in frontend
+2026-12-09 15:45:50,033 - INFO - employee_chatbot - Generating chatbot response.
+2026-12-09 15:45:50,563 - INFO - httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-09 15:45:50,566 - INFO - employee_chatbot - Response generated successfully.
+2026-12-09 15:45:50,570 - INFO - employee_chatbot - AI response received successfully.
+2026-12-09 15:45:50,574 - INFO - employee_chatbot - AI response displayed.
+2026-12-09 15:46:06,609 - INFO - employee_chatbot - User submitted a question.
+2026-12-09 15:46:06,609 - INFO - employee_chatbot - Sending chat request to FastAPI.
+2026-12-09 15:46:06,620 - INFO - employee_chatbot - Received user input: what is my role
+2026-12-09 15:46:06,620 - INFO - employee_chatbot - Generating chatbot response.
+2026-12-09 15:46:10,851 - INFO - httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-09 15:46:10,852 - INFO - employee_chatbot - Response generated successfully.
+2026-12-09 15:46:10,860 - INFO - employee_chatbot - AI response received successfully.
+2026-12-09 15:46:10,860 - INFO - employee_chatbot - AI response displayed.
